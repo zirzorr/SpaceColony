@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#1A1A2E">
+
+    <TextView
+        android:id="@+id/tvThreatInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="THREAT: ALIEN SWARM"
+        android:textColor="#FF4C60"
+        android:textSize="22sp"
+        android:gravity="center"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvThreatHP"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HP: 25"
+        android:textColor="#FF4C60"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <TextView
+            android:id="@+id/tvMissionLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Waiting for orders..."
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"/>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/layoutControls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/btnAttack"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="ATTACK"
+            android:backgroundTint="#FF4C60"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnFinishMission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RETURN TO BASE"
+        android:visibility="gone"
+        android:backgroundTint="#00D2FC"/>
+
+</LinearLayout>
